@@ -7,7 +7,7 @@ Je suis passionné par l’intelligence artificielle, le Machine Learning, la sc
 Je travaille aussi dans le domaine du digital : montage vidéo, création de visuels et création de vidéos assistée par l’IA.
 
 📍 Abomey, Zou, Bénin  
-🌐 [Portfolio digital](https://calebcreative.online/)  
+🌐 [Portfolio digital](https://calebcreative.online/portfolio)  
 💼 [LinkedIn](https://bj.linkedin.com/in/caleb-agbakou-882548426)  
 📧 [calebagbakou@gmail.com](mailto:calebagbakou@gmail.com)
 
@@ -46,10 +46,10 @@ Je travaille aussi dans le domaine du digital : montage vidéo, création de vis
 | Projet | Description |
 |---|---|
 | [student_performance](https://github.com/Calebagbakou/student_performance) | Analyse des résultats scolaires et prédiction de la note finale d’un élève à partir de son profil, de son parcours et de ses notes des deux premières périodes. |
-| [Projet_Estmation_Prix_PC](https://github.com/Calebagbakou/Projet_Estmation_Prix_PC) | Projet autour de l’estimation du prix d’un ordinateur. |
+| [Projet_Estmation_Prix_PC](https://github.com/Calebagbakou/Projet_Estmation_Prix_PC) | Projet de Machine Learning autour de l’estimation du prix d’un ordinateur à partir de ses caractérisques. |
 | [Caleb_Portfolio](https://github.com/Calebagbakou/Caleb_Portfolio) | Portfolio numérique présentant mes activités dans le domaine du digital. |
-| [DefiMental](https://github.com/Calebagbakou/DefiMental) | Plateforme de quiz chronométrés pour entraîner la rapidité dans différents domaines. |
-| [VM](https://github.com/Calebagbakou/VM) | Projet hébergé sur GitHub. |
+| [DefiMental](https://github.com/Calebagbakou/DefiMental) | Plateforme de quiz chronométrés pour entraîner la rapidité dans différents domaines et préparer pour les tests techniques. |
+
 
 ---
 
@@ -67,7 +67,7 @@ Je travaille aussi dans le domaine du digital : montage vidéo, création de vis
 N’hésitez pas à me contacter pour échanger autour de l’IA, de la Data Science, de la Computer Vision, de la cybersécurité ou de projets créatifs digitaux.
 
 <p align="left">
-  <a href="https://calebcreative.online/"><img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://calebcreative.online/portfolio"><img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://bj.linkedin.com/in/caleb-agbakou-882548426"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:calebagbakou@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
